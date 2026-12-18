@@ -1,0 +1,32 @@
+[server]
+token_env = "TW_GATEWAY_TOKEN"
+max_request_bytes = 2097152
+timeout_seconds = 180
+
+[providers.azure]
+base_url = "https://example-resource.openai.azure.com/openai/v1"
+auth = "api-key"
+api_key_env = "AZURE_OPENAI_API_KEY"
+
+[models.azure-chat]
+provider = "azure"
+upstream_model = "replace-with-your-deployment"
+protocols = ["chat"]
+
+# Optional native Responses endpoint (verify deployment compatibility first):
+# [models.azure-responses]
+# provider = "azure"
+# upstream_model = "replace-with-your-deployment"
+# protocols = ["responses"]
+
+# Optional Anthropic route:
+# [providers.anthropic]
+# base_url = "https://api.anthropic.com/v1"
+# auth = "x-api-key"
+# api_key_env = "ANTHROPIC_API_KEY"
+# anthropic_version = "2023-06-01"
+#
+# [models.claude-chat]
+# provider = "anthropic"
+# upstream_model = "replace-with-supported-model"
+# protocols = ["messages"]

@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.env.*
+gateway.toml
+*.local.toml
+*.pem
+*.key
+*.p12
+.venv
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+dist
+build
